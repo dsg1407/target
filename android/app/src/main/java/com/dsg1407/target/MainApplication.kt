@@ -1,4 +1,4 @@
-package com.target
+package com.dsg1407.target
 
 import android.app.Application
 import android.content.res.Configuration
